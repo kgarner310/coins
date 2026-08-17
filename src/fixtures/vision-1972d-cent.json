@@ -1,0 +1,23 @@
+{
+  "image_quality": {
+    "obverse": "good",
+    "reverse": "good",
+    "glare": false,
+    "blur": false
+  },
+  "observations": {
+    "country": "United States",
+    "denomination": "1 cent",
+    "year": 1972,
+    "mint_mark": "D",
+    "obverse_subject": "Abraham Lincoln",
+    "reverse_subject": "Lincoln Memorial",
+    "obverse_text": ["IN GOD WE TRUST", "LIBERTY", "1972 D"],
+    "reverse_text": ["UNITED STATES OF AMERICA", "E PLURIBUS UNUM", "ONE CENT"],
+    "metal_appearance": "copper"
+  },
+  "possible_anomalies": [],
+  "identification_confidence": 0.94,
+  "needs_rescan": false,
+  "rescan_instruction": null
+}

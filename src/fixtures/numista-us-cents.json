@@ -1,0 +1,123 @@
+{
+  "_note": "Synthetic fixture shaped like Numista v3 API responses, for DEMO_MODE and tests. IDs 900xxx are fake and do not reference real Numista records.",
+  "types": [
+    {
+      "id": 900001,
+      "title": "1 Cent \"Lincoln Memorial Cent\" (brass)",
+      "category": "coin",
+      "issuer": { "code": "united-states", "name": "United States" },
+      "min_year": 1959,
+      "max_year": 1982
+    },
+    {
+      "id": 900002,
+      "title": "1 Cent \"Lincoln Wheat Cent\"",
+      "category": "coin",
+      "issuer": { "code": "united-states", "name": "United States" },
+      "min_year": 1909,
+      "max_year": 1958
+    },
+    {
+      "id": 900003,
+      "title": "1 Cent \"Indian Head Cent\"",
+      "category": "coin",
+      "issuer": { "code": "united-states", "name": "United States" },
+      "min_year": 1859,
+      "max_year": 1909
+    },
+    {
+      "id": 900004,
+      "title": "1 Dime \"Roosevelt Dime\" (clad)",
+      "category": "coin",
+      "issuer": { "code": "united-states", "name": "United States" },
+      "min_year": 1965,
+      "max_year": 2026
+    }
+  ],
+  "details": {
+    "900001": {
+      "id": 900001,
+      "title": "1 Cent \"Lincoln Memorial Cent\" (brass)",
+      "issuer": { "code": "united-states", "name": "United States" },
+      "min_year": 1959,
+      "max_year": 1982,
+      "value": { "text": "1 Cent" },
+      "obverse": {
+        "description": "Portrait of Abraham Lincoln facing right",
+        "lettering": "IN GOD WE TRUST LIBERTY 1972 D"
+      },
+      "reverse": {
+        "description": "Lincoln Memorial building",
+        "lettering": "UNITED STATES OF AMERICA E PLURIBUS UNUM ONE CENT"
+      },
+      "mints": [
+        { "id": 1, "name": "Philadelphia Mint" },
+        { "id": 2, "name": "Denver Mint" },
+        { "id": 3, "name": "San Francisco Mint" }
+      ],
+      "composition": { "text": "Brass (95% copper, 5% zinc)" }
+    },
+    "900002": {
+      "id": 900002,
+      "title": "1 Cent \"Lincoln Wheat Cent\"",
+      "issuer": { "code": "united-states", "name": "United States" },
+      "min_year": 1909,
+      "max_year": 1958,
+      "value": { "text": "1 Cent" },
+      "obverse": {
+        "description": "Portrait of Abraham Lincoln facing right",
+        "lettering": "IN GOD WE TRUST LIBERTY 1955"
+      },
+      "reverse": {
+        "description": "Wheat ears flanking the denomination",
+        "lettering": "UNITED STATES OF AMERICA E PLURIBUS UNUM ONE CENT"
+      },
+      "mints": [
+        { "id": 1, "name": "Philadelphia Mint" },
+        { "id": 2, "name": "Denver Mint" },
+        { "id": 3, "name": "San Francisco Mint" }
+      ],
+      "composition": { "text": "Bronze (95% copper, 5% tin and zinc)" }
+    },
+    "900003": {
+      "id": 900003,
+      "title": "1 Cent \"Indian Head Cent\"",
+      "issuer": { "code": "united-states", "name": "United States" },
+      "min_year": 1859,
+      "max_year": 1909,
+      "value": { "text": "1 Cent" },
+      "obverse": {
+        "description": "Liberty wearing an Indian headdress",
+        "lettering": "UNITED STATES OF AMERICA 1877"
+      },
+      "reverse": {
+        "description": "Oak wreath with shield",
+        "lettering": "ONE CENT"
+      },
+      "mints": [{ "id": 1, "name": "Philadelphia Mint" }],
+      "composition": { "text": "Bronze" }
+    },
+    "900004": {
+      "id": 900004,
+      "title": "1 Dime \"Roosevelt Dime\" (clad)",
+      "issuer": { "code": "united-states", "name": "United States" },
+      "min_year": 1965,
+      "max_year": 2026,
+      "value": { "text": "1 Dime = 10 Cents" },
+      "obverse": {
+        "description": "Portrait of Franklin D. Roosevelt facing left",
+        "lettering": "LIBERTY IN GOD WE TRUST"
+      },
+      "reverse": {
+        "description": "Torch flanked by olive and oak branches",
+        "lettering": "UNITED STATES OF AMERICA ONE DIME E PLURIBUS UNUM"
+      },
+      "mints": [
+        { "id": 1, "name": "Philadelphia Mint" },
+        { "id": 2, "name": "Denver Mint" },
+        { "id": 3, "name": "San Francisco Mint" }
+      ],
+      "composition": { "text": "Copper-nickel clad copper" }
+    }
+  }
+}
