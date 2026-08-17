@@ -1,0 +1,25 @@
+{
+  "image_quality": {
+    "obverse": "good",
+    "reverse": "acceptable",
+    "glare": false,
+    "blur": false
+  },
+  "observations": {
+    "country": "United States",
+    "denomination": "1 cent",
+    "year": 1955,
+    "mint_mark": null,
+    "obverse_subject": "Abraham Lincoln",
+    "reverse_subject": "Wheat ears flanking denomination",
+    "obverse_text": ["IN GOD WE TRUST", "LIBERTY", "1955"],
+    "reverse_text": ["UNITED STATES OF AMERICA", "E PLURIBUS UNUM", "ONE CENT"],
+    "metal_appearance": "copper"
+  },
+  "possible_anomalies": [
+    "possible doubling on the date digits and LIBERTY"
+  ],
+  "identification_confidence": 0.9,
+  "needs_rescan": false,
+  "rescan_instruction": null
+}
